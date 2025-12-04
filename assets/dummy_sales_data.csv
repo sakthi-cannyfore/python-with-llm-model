@@ -1,0 +1,11 @@
+Region,Product,Total_Sales,Profit
+North,Widget A,12000,3000
+South,Widget B,15000,4000
+East,Widget C,10000,2500
+West,Widget D,13000,3200
+North,Widget B,11000,2800
+South,Widget C,14000,3500
+East,Widget D,9000,2000
+West,Widget A,12500,3100
+North,Widget C,13500,3300
+South,Widget D,14500,3700

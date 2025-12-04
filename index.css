@@ -1,0 +1,133 @@
+body {
+  background-color: #121212;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #00bcd4;
+}
+.card {
+  background: #1e1e1e;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ccc;
+}
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #2b2b2b;
+  color: #fff;
+}
+input[type="file"] {
+  padding: 4px;
+}
+button {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  background: #00bcd4;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #0097a7;
+}
+.response {
+  white-space: pre-wrap;
+  background: #222;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 15px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+.qa-block {
+  border-bottom: 1px solid #333;
+  padding: 10px 0;
+}
+img {
+  max-width: 100%;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+details {
+  margin-top: 8px;
+}
+summary {
+  cursor: pointer;
+  color: #00bcd4;
+}
+
+.qa-block {
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.response {
+  white-space: pre-wrap;
+  background: #2a2929;
+  color: #28a745;
+  padding: 8px;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+.response-json {
+  white-space: pre-wrap;
+  background: #2a2929;
+  color: #28a745;
+  padding: 8px;
+  height: 50px;
+  border-radius: 6px;
+  font-family: monospace;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+img {
+  max-width: 400px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.icon-btn {
+  margin-left: 10px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+}
+
+.copy-btn {
+  background: #007bff;
+  color: #fff;
+}
+
+.text-green {
+  color: rgb(5, 207, 5);
+}
+
+.download-btn {
+  background: #28a745;
+  color: #fff;
+}
